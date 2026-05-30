@@ -4,15 +4,18 @@ import Link from "next/link";
 import { ContentPage } from "@/components/content-page";
 import { JsonLd } from "@/components/json-ld";
 import { TourCard } from "@/components/tour-card";
-import { oldenTourCards, oldenTourListItems } from "@/lib/olden-tours";
+import {
+  nordfjordeidTourCards,
+  nordfjordeidTourListItems,
+} from "@/lib/nordfjordeid-tours";
 import { buildPageMetadata } from "@/lib/site-metadata";
 import { buildItemListSchema } from "@/lib/site-schema";
 import { imageAlts, siteImages } from "@/lib/site-images";
 
 const pageMeta = {
-  title: "Olden Excursions — All Shore Tours for Cruise Passengers",
+  title: "Nordfjordeid Excursions, All Shore Tours for Cruise Passengers",
   description:
-    "Browse all Olden shore excursions for cruise passengers: Briksdal Glacier, private glacier tours, Loen Skylift, walking tours, and scenic lakes and waterfalls experiences.",
+    "Browse all Nordfjordeid shore excursions for cruise passengers: Briksdal Glacier, Mount Stranda viewpoints, Viking heritage walks, Tvinnefossen waterfall, and private highlights tours.",
   path: "/excursions",
   ogImage: siteImages.briksdalGlacier,
   ogImageAlt: imageAlts.briksdalGlacier,
@@ -26,36 +29,40 @@ const breadcrumbs = [
 ] as const;
 
 const relatedLinks = [
-  { label: "Olden port guide", href: "/olden-port-guide" },
-  { label: "One day in Olden", href: "/one-day-in-olden" },
-  { label: "Is Olden worth visiting?", href: "/is-olden-worth-visiting" },
+  { label: "Nordfjordeid port guide", href: "/nordfjordeid-port-guide" },
+  { label: "One day in Nordfjordeid", href: "/one-day-in-nordfjordeid" },
+  {
+    label: "Is Nordfjordeid worth visiting?",
+    href: "/is-nordfjordeid-worth-visiting",
+  },
 ] as const;
 
 const faqs = [
   {
-    question: "What is the best Olden excursion for first-time cruise visitors?",
+    question:
+      "What is the best Nordfjordeid excursion for first-time cruise visitors?",
     answer:
-      "The Briksdal Glacier and Olden Lake Discovery tour is the headline choice when you have four or more hours in port. For shorter calls, the Olden Walking and Village Highlights tour covers the village in around 90 minutes to two hours.",
+      "The Briksdal Glacier Discovery tour is the headline choice when you have six or more hours in port. For shorter calls, the Viking Heritage and Village Walk or Tvinnefossen Waterfall tour fits comfortably.",
   },
   {
-    question: "How do I choose between Olden shore excursions?",
+    question: "How do I choose between Nordfjordeid shore excursions?",
     answer:
-      "Match the tour to your hours ashore: walking tours suit under-four-hour calls; Briksdal and scenic lakes tours suit 4–6 hours; Briksdal or Loen Skylift suit 6–8 hours; private glacier and full valley combinations need 8+ hours. Use the Cruise Smart Planner on the homepage.",
+      "Match the tour to your hours ashore: Viking heritage suits under-three-hour calls; Tvinnefossen and private highlights suit 3 to 4 hours; Mount Stranda may fit 4 to 6 hours; Briksdal Glacier and Mount Stranda suit 6 to 8 hours. Use the Cruise Smart Planner on the homepage.",
   },
   {
-    question: "Do all Olden excursions depart near the cruise port?",
+    question: "Do all Nordfjordeid excursions depart near the cruise port?",
     answer:
-      "Yes. Featured tours meet in Olden village centre near the cruise pier — typically within a few minutes of where you come ashore.",
+      "Yes. Featured tours meet in Nordfjordeid village centre near the cruise pier, typically within a few minutes of where you come ashore.",
   },
 ] as const;
 
 export default function ExcursionsIndexPage() {
   return (
     <>
-      <JsonLd data={[buildItemListSchema(oldenTourListItems)]} />
+      <JsonLd data={[buildItemListSchema(nordfjordeidTourListItems)]} />
       <ContentPage
-        title="Olden Excursions"
-        lead="Every cruise-friendly shore excursion in Olden — Briksdal Glacier, Loen Skylift, village walks, and scenic valley touring — with return-to-ship timing in mind."
+        title="Nordfjordeid Excursions"
+        lead="Every cruise-friendly shore excursion in Nordfjordeid, Briksdal Glacier, Mount Stranda viewpoints, Viking heritage, waterfall scenery, and private touring, with return-to-ship timing in mind."
         heroImage={pageMeta.ogImage}
         heroImageAlt={pageMeta.ogImageAlt}
         pagePath={pageMeta.path}
@@ -63,7 +70,7 @@ export default function ExcursionsIndexPage() {
         breadcrumbs={breadcrumbs}
         relatedLinks={relatedLinks}
         faqs={faqs}
-        ctaTitle="Need help choosing an Olden tour?"
+        ctaTitle="Need help choosing a Nordfjordeid tour?"
         ctaText="Use the Cruise Smart Planner on the homepage to match tours to your ship's timetable."
         ctaHref="/#planner"
         ctaButtonLabel="Open Cruise Smart Planner"
@@ -71,7 +78,7 @@ export default function ExcursionsIndexPage() {
           <section className="border-b bg-surface-muted">
             <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
               <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
-                {oldenTourCards.map((tour) => (
+                {nordfjordeidTourCards.map((tour) => (
                   <TourCard
                     key={tour.href}
                     href={tour.href}
@@ -88,12 +95,12 @@ export default function ExcursionsIndexPage() {
         }
       >
         <section>
-          <h2>Compare Olden shore excursions</h2>
+          <h2>Compare Nordfjordeid shore excursions</h2>
           <p>
-            Each tour below is designed for cruise passengers calling at Olden.
-            Briksdal Glacier and Loen Skylift need the longest port windows;
-            walking tours fit shorter schedules. Private glacier tours suit
-            full-day port calls.
+            Each tour below is designed for cruise passengers calling at
+            Nordfjordeid. Briksdal Glacier and Mount Stranda need the longest
+            port windows; Viking heritage and waterfall tours fit shorter
+            schedules. Private highlights tours suit varied timetables.
           </p>
           <p>
             For port-day planning tools and tier-based recommendations, use the{" "}

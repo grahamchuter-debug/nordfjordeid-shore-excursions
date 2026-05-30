@@ -24,84 +24,114 @@ export type CruisePortDayPlannerConfig = {
   tiers: readonly PortTimeTier[];
 };
 
-export const oldenPortDayPlannerConfig: CruisePortDayPlannerConfig = {
-  portName: "Olden",
-  heading: "Olden Cruise Smart Planner™",
+export const nordfjordeidPortDayPlannerConfig: CruisePortDayPlannerConfig = {
+  portName: "Nordfjordeid",
+  heading: "Nordfjordeid Cruise Smart Planner™",
   subtitle: "Plan your shore excursions around your actual time in port.",
-  supportingCopy: "Built specifically for cruise passengers visiting Olden.",
+  supportingCopy:
+    "Built specifically for cruise passengers visiting peaceful Nordfjordeid on Nordfjord.",
   returnBufferNote:
     "Always confirm your cruise line's official all-aboard time, as this may be earlier than the published departure time.",
   tiers: [
     {
       minHours: 0,
-      maxHours: 4,
-      label: "Under 4 hours",
+      maxHours: 3,
+      label: "Under 3 hours",
       confidenceScore: 40,
-      confidenceLabel: "Limited Port Call",
+      confidenceLabel: "Very Short Port Call",
       confidenceMessage:
-        "Best suited to a compact village walk or short scenic viewpoint options near the harbour.",
+        "Best suited to Viking heritage and village time near the harbour rather than longer countryside tours.",
       excursions: [
         {
-          label: "Olden Walking and Village Highlights",
-          href: "/excursions/olden-walking-tour",
+          label: "Viking Heritage and Village Walk",
+          href: "/excursions/viking-heritage-village-walk",
         },
-        { label: "Short scenic viewpoint options" },
+        { label: "Harbour and village time" },
       ],
       dayPlan: [
-        "Disembark promptly and stay within the compact Olden village area",
-        "Choose the walking tour or a brief harbour stroll with local viewpoints",
-        "Skip Briksdal Glacier and Loen Skylift — not enough margin on valley roads",
+        "Disembark promptly and stay within the compact Nordfjordeid village",
+        "Walk the harbour and visit Sagastad Viking Centre if time allows",
+        "Skip Briksdal Glacier and Mount Stranda routes on very short calls",
         "Be back at the gangway by your recommended return time",
+      ],
+    },
+    {
+      minHours: 3,
+      maxHours: 4,
+      label: "3 to 4 hours",
+      confidenceScore: 65,
+      confidenceLabel: "Good Short Port Call",
+      confidenceMessage:
+        "Enough time for Tvinnefossen waterfall scenery, Viking heritage, or a private highlights tour with comfortable margins.",
+      excursions: [
+        {
+          label: "Tvinnefossen Waterfall and Scenic Countryside",
+          href: "/excursions/tvinnefossen-waterfall",
+        },
+        {
+          label: "Viking Heritage and Village Walk",
+          href: "/excursions/viking-heritage-village-walk",
+        },
+        {
+          label: "Private Nordfjordeid Highlights",
+          href: "/excursions/private-nordfjordeid-highlights",
+        },
+      ],
+      dayPlan: [
+        "Arrive in Nordfjordeid and head to your excursion meeting point",
+        "Morning or early afternoon: waterfall tour or Viking heritage walk",
+        "Add brief harbour time only if return times are confirmed",
+        "Keep 45 minutes before all aboard for pier access",
       ],
     },
     {
       minHours: 4,
       maxHours: 6,
-      label: "4–6 hours",
-      confidenceScore: 65,
-      confidenceLabel: "Short but Usable Port Call",
+      label: "4 to 6 hours",
+      confidenceScore: 75,
+      confidenceLabel: "Moderate Port Call",
       confidenceMessage:
-        "Good for Briksdal Glacier and Olden Lake, or a scenic lakes and waterfalls countryside tour.",
+        "Mount Stranda panoramic touring may fit if ship timing allows, alongside private highlights options.",
       excursions: [
         {
-          label: "Briksdal Glacier and Olden Lake Discovery",
-          href: "/excursions/briksdal-glacier-olden-lake",
+          label: "Mount Stranda and Panoramic Views if ship timing allows",
+          href: "/excursions/mount-stranda-panoramic-views",
         },
         {
-          label: "Scenic Lakes, Glaciers and Waterfalls Tour",
-          href: "/excursions/lakes-glaciers-waterfalls",
+          label: "Private Nordfjordeid Highlights",
+          href: "/excursions/private-nordfjordeid-highlights",
         },
       ],
       dayPlan: [
-        "Arrive in Olden and head to your excursion meeting point",
-        "Morning or early afternoon: Briksdal Glacier or scenic valley tour",
-        "Add a short village walk only if return times are confirmed",
-        "Allow 45 minutes before all aboard to reach the cruise pier",
+        "Confirm your excursion departure near Nordfjordeid village",
+        "Morning: Mount Stranda scenic tour if your schedule clearly allows",
+        "Otherwise choose private highlights or waterfall and Viking heritage",
+        "Return to port by recommended return time",
       ],
     },
     {
       minHours: 6,
       maxHours: 8,
-      label: "6–8 hours",
+      label: "6 to 8 hours",
       confidenceScore: 90,
       confidenceLabel: "Strong Port Call",
       confidenceMessage:
-        "Enough time for Briksdal Glacier and Olden Lake, or Loen Skylift and Mount Hoven viewpoints.",
+        "Enough time for Briksdal Glacier Discovery or Mount Stranda panoramic touring with fjord and mountain scenery.",
       excursions: [
         {
-          label: "Briksdal Glacier and Olden Lake Discovery",
-          href: "/excursions/briksdal-glacier-olden-lake",
+          label: "Briksdal Glacier Discovery",
+          href: "/excursions/briksdal-glacier-discovery",
         },
         {
-          label: "Loen Skylift and Mount Hoven Viewpoint",
-          href: "/excursions/loen-skylift-mount-hoven",
+          label: "Mount Stranda and Panoramic Views",
+          href: "/excursions/mount-stranda-panoramic-views",
         },
       ],
       dayPlan: [
-        "Arrive in Olden and confirm your first excursion departure",
-        "Morning: Briksdal Glacier or Loen Skylift tour",
-        "Midday: Lunch in the harbour area",
-        "Return to port by recommended return time",
+        "Disembark early for glacier or scenic tour departures on busy cruise days",
+        "Morning to afternoon: Briksdal Glacier or Mount Stranda tour",
+        "Pack layers for mountain roads and glacier walking",
+        "Allow 45 minutes before all aboard at Nordfjordeid pier",
       ],
     },
     {
@@ -111,30 +141,64 @@ export const oldenPortDayPlannerConfig: CruisePortDayPlannerConfig = {
       confidenceScore: 95,
       confidenceLabel: "Excellent Full Day",
       confidenceMessage:
-        "Ideal for private glacier touring, Loen Skylift, and full scenic valley combinations.",
+        "Ideal for Briksdal Glacier Discovery, private highlights, and relaxed village and Viking heritage time.",
       conversionNote:
-        "Most cruise passengers with 8+ hours in Olden combine the Private Briksdal Glacier tour with Loen Skylift or a full scenic valley day.",
+        "Most cruise passengers with 8+ hours in Nordfjordeid combine Briksdal Glacier Discovery with private highlights or a relaxed afternoon at Sagastad and the harbour.",
       excursions: [
         {
-          label: "Private Briksdal Glacier and Olden Lake Discovery",
-          href: "/excursions/private-briksdal-glacier-olden-lake",
+          label: "Briksdal Glacier Discovery",
+          href: "/excursions/briksdal-glacier-discovery",
         },
         {
-          label: "Loen Skylift and Mount Hoven Viewpoint",
-          href: "/excursions/loen-skylift-mount-hoven",
+          label: "Private Nordfjordeid Highlights",
+          href: "/excursions/private-nordfjordeid-highlights",
         },
-        { label: "Full scenic valley combinations" },
+        { label: "Relaxed village and Viking heritage time" },
       ],
       dayPlan: [
         "Arrive early and confirm your first excursion departure",
-        "Morning: Private Briksdal Glacier or Loen Skylift",
-        "Midday: Lunch in Olden village or at Mount Hoven restaurant",
-        "Afternoon: Scenic lakes tour or additional valley viewpoints",
+        "Morning: Briksdal Glacier Discovery full-day tour",
+        "Midday: Lunch in Nordfjordeid village or at a scenic stop",
+        "Afternoon: Private highlights or Sagastad and harbour time",
         "Keep the final hour free near the cruise port for a calm return to ship",
       ],
     },
   ],
 };
+
+export const plannerInterestGroups = [
+  {
+    title: "Active",
+    items: [
+      {
+        label: "Briksdal Glacier Discovery",
+        href: "/excursions/briksdal-glacier-discovery",
+      },
+    ],
+  },
+  {
+    title: "Easy walking",
+    items: [
+      {
+        label: "Viking Heritage and Village Walk",
+        href: "/excursions/viking-heritage-village-walk",
+      },
+      {
+        label: "Tvinnefossen Waterfall and Scenic Countryside",
+        href: "/excursions/tvinnefossen-waterfall",
+      },
+    ],
+  },
+  {
+    title: "Private",
+    items: [
+      {
+        label: "Private Nordfjordeid Highlights Tour",
+        href: "/excursions/private-nordfjordeid-highlights",
+      },
+    ],
+  },
+] as const;
 
 export const RECOMMENDED_RETURN_BUFFER_MINUTES = 45;
 export const LATEST_COMFORTABLE_RETURN_BUFFER_MINUTES = 30;

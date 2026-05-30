@@ -4,47 +4,56 @@ import { siteConfig } from "@/lib/site-config";
 
 const planYourVisitLinks = [
   { label: "All Excursions", href: "/excursions" },
-  { label: "Olden Port Guide", href: "/olden-port-guide" },
-  { label: "One Day in Olden", href: "/one-day-in-olden" },
-  { label: "Is Olden Worth Visiting?", href: "/is-olden-worth-visiting" },
-  { label: "Best Time to Visit Olden", href: "/best-time-to-visit-olden" },
+  { label: "Nordfjordeid Port Guide", href: "/nordfjordeid-port-guide" },
+  { label: "One Day in Nordfjordeid", href: "/one-day-in-nordfjordeid" },
+  {
+    label: "Is Nordfjordeid Worth Visiting?",
+    href: "/is-nordfjordeid-worth-visiting",
+  },
+  {
+    label: "Best Time to Visit Nordfjordeid",
+    href: "/best-time-to-visit-nordfjordeid",
+  },
 ] as const;
 
 const cruiseToolsLinks = [
   {
-    label: "Briksdal Glacier & Olden Lake",
-    href: "/excursions/briksdal-glacier-olden-lake",
+    label: "Briksdal Glacier Discovery",
+    href: "/excursions/briksdal-glacier-discovery",
   },
   {
-    label: "Private Briksdal Glacier",
-    href: "/excursions/private-briksdal-glacier-olden-lake",
+    label: "Mount Stranda Panoramic Views",
+    href: "/excursions/mount-stranda-panoramic-views",
   },
   {
-    label: "Loen Skylift & Mount Hoven",
-    href: "/excursions/loen-skylift-mount-hoven",
+    label: "Viking Heritage Village Walk",
+    href: "/excursions/viking-heritage-village-walk",
   },
-  { label: "Olden Walking Tour", href: "/excursions/olden-walking-tour" },
   {
-    label: "Lakes, Glaciers & Waterfalls",
-    href: "/excursions/lakes-glaciers-waterfalls",
+    label: "Tvinnefossen Waterfall",
+    href: "/excursions/tvinnefossen-waterfall",
+  },
+  {
+    label: "Private Nordfjordeid Highlights",
+    href: "/excursions/private-nordfjordeid-highlights",
   },
 ] as const;
 
 const whyBookWithUs = [
   "Cruise passenger friendly",
   "Return to ship timing guidance",
-  "Glacier valley specialists",
+  "Fjord village and Viking heritage specialists",
 ] as const;
 
 const trustBullets = [
   "Return-to-ship friendly itineraries",
   "Cruise passenger focused guides",
-  "Glacier, lake, and valley viewpoint planning",
+  "Glacier, Viking heritage, and viewpoint planning",
 ] as const;
 
 const ctaSecondaryLinks = [
-  { label: "Olden Port Guide", href: "/olden-port-guide" },
-  { label: "One Day in Olden", href: "/one-day-in-olden" },
+  { label: "Nordfjordeid Port Guide", href: "/nordfjordeid-port-guide" },
+  { label: "One Day in Nordfjordeid", href: "/one-day-in-nordfjordeid" },
 ] as const;
 
 function FooterColumn({
@@ -70,11 +79,11 @@ export function SiteFooter() {
       <section className="border-t border-white/10 bg-navy text-white">
         <div className="mx-auto max-w-3xl px-4 py-10 text-center sm:px-6 sm:py-12">
           <h2 className="text-xl font-bold sm:text-2xl">
-            Ready to plan your Olden cruise day?
+            Ready to plan your Nordfjordeid cruise day?
           </h2>
           <p className="mx-auto mt-3 max-w-2xl text-sm leading-6 text-white/80 sm:text-base">
             Browse shore excursions, port guides, and planning tools designed
-            specifically for cruise passengers visiting Olden.
+            specifically for cruise passengers visiting Nordfjordeid.
           </p>
           <Link
             href={siteConfig.shoreExcursionsPath}
@@ -113,9 +122,10 @@ export function SiteFooter() {
                 {siteConfig.name}
               </Link>
               <p className="mt-3 max-w-sm text-sm leading-6 text-white/65">
-                Independent Olden cruise port guides and shore excursion
-                planning for passengers visiting Briksdal Glacier, Olden Lake,
-                Loen Skylift, and dramatic Nordfjord glacier valleys.
+                Independent Nordfjordeid cruise port guides and shore excursion
+                planning for passengers visiting Briksdal Glacier, Hornindal
+                Lake, Mount Stranda viewpoints, Sagastad Viking heritage, and
+                peaceful fjord village scenery.
               </p>
               <ul className="mt-4 space-y-2">
                 {trustBullets.map((item) => (

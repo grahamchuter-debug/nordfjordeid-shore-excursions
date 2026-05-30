@@ -2,13 +2,13 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #1e293b;
-  --surface-muted: #eef2f5;
-  --navy: #1a2e28;
-  --navy-deep: #0f1f1a;
-  --norway-blue: #5bafd4;
-  --norway-blue-hover: #4a9ec4;
-  --norway-red: #1b4332;
+  --foreground: #334155;
+  --surface-muted: #f5f0e6;
+  --navy: #0c2340;
+  --navy-deep: #071829;
+  --norway-blue: #3d7ea6;
+  --norway-blue-hover: #2f6689;
+  --norway-red: #b8860b;
   --border-light: #cbd5e1;
 }
 
@@ -58,7 +58,7 @@ body {
 }
 
 .accent-bar-green {
-  background-color: var(--norway-red);
+  background-color: #2d5a4a;
 }
 
 .btn-primary {
@@ -117,17 +117,17 @@ body {
 .page-hero-overlay {
   background: linear-gradient(
     180deg,
-    rgb(15 31 26 / 0.78) 0%,
-    rgb(26 46 40 / 0.62) 100%
+    rgb(7 24 41 / 0.82) 0%,
+    rgb(12 35 64 / 0.68) 100%
   );
 }
 
 .page-hero-overlay-light {
   background: linear-gradient(
     180deg,
-    rgb(15 31 26 / 0.5) 0%,
-    rgb(26 46 40 / 0.38) 50%,
-    rgb(26 46 40 / 0.55) 100%
+    rgb(7 24 41 / 0.55) 0%,
+    rgb(12 35 64 / 0.42) 50%,
+    rgb(12 35 64 / 0.62) 100%
   );
 }
 

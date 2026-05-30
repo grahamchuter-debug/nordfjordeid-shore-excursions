@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
     default:
-      "Olden Shore Excursions | Glacier Tours & Cruise Port Guides for Passengers",
+      "Nordfjordeid Shore Excursions | Fjord Tours & Cruise Port Guides for Passengers",
     template: `%s | ${siteConfig.name}`,
   },
   description: siteConfig.defaultDescription,
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title:
-      "Olden Shore Excursions | Glacier Tours & Cruise Port Guides for Passengers",
+      "Nordfjordeid Shore Excursions | Fjord Tours & Cruise Port Guides for Passengers",
     description: siteConfig.defaultDescription,
     url: siteConfig.url,
     siteName: siteConfig.name,
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title:
-      "Olden Shore Excursions | Glacier Tours & Cruise Port Guides for Passengers",
+      "Nordfjordeid Shore Excursions | Fjord Tours & Cruise Port Guides for Passengers",
     description: siteConfig.defaultDescription,
     images: [siteConfig.defaultOgImage],
   },

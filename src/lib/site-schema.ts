@@ -9,7 +9,7 @@ export function buildOrganizationSchema() {
     description: siteConfig.defaultDescription,
     areaServed: {
       "@type": "Place",
-      name: "Olden, Vestland, Norway",
+      name: "Nordfjordeid, Vestland, Norway",
     },
   };
 }
@@ -92,7 +92,7 @@ export function buildBreadcrumbSchema(
 
 export function buildItemListSchema(
   items: readonly { name: string; description: string }[],
-  listName = "Popular Olden shore excursions for cruise passengers",
+  listName = "Popular Nordfjordeid shore excursions for cruise passengers",
 ) {
   return {
     "@context": "https://schema.org",

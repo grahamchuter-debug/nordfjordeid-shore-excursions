@@ -52,12 +52,12 @@ export function ContentPage({
   faqs,
   breadcrumbs,
   belowHero,
-  ctaTitle = "Plan your Olden shore excursion",
+  ctaTitle = "Plan your Nordfjordeid shore excursion",
   ctaText = "Browse cruise-friendly tours designed around your ship's time in port, with enough margin to return before all aboard.",
   ctaHref = siteConfig.shoreExcursionsPath,
-  ctaButtonLabel = "View Olden shore excursions",
+  ctaButtonLabel = "View Nordfjordeid shore excursions",
   showShipReassurance = true,
-  relatedSectionTitle = "Related Olden guides",
+  relatedSectionTitle = "Related Nordfjordeid guides",
 }: ContentPageProps) {
   const schema = [
     buildWebPageSchema({
@@ -84,7 +84,7 @@ export function ContentPage({
           </p>
           {showShipReassurance ? (
             <p className="badge-accent-red mt-5 inline-flex rounded-full px-4 py-1.5 text-xs font-medium text-white/95 backdrop-blur-sm sm:text-sm">
-              Return to ship on time — cruise passenger friendly
+              Return to ship on time, cruise passenger friendly
             </p>
           ) : null}
         </PageHero>
