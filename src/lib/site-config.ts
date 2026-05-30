@@ -5,7 +5,7 @@ export const siteConfig = {
   url: "https://nordfjordeidshoreexcursions.com",
   locale: "en_GB",
   defaultDescription:
-    "Independent Nordfjordeid cruise port guides and shore excursion planning for passengers visiting Briksdal Glacier, Hornindal Lake, Mount Stranda viewpoints, Viking heritage at Sagastad, and peaceful fjord village scenery.",
+    "Independent Nordfjordeid cruise port guides and shore excursion planning — Viking heritage at Sagastad and the Myklebust Ship, plus Briksdal Glacier, Hornindal Lake, Mount Stranda viewpoints, and peaceful fjord village scenery.",
   defaultOgImage: siteImages.hero,
   defaultOgImageAlt: imageAlts.hero,
   copyrightEntity: "Nordfjordeid Shore Excursions",

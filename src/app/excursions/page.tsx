@@ -5,6 +5,7 @@ import { ContentPage } from "@/components/content-page";
 import { JsonLd } from "@/components/json-ld";
 import { TourCard } from "@/components/tour-card";
 import {
+  featuredVikingTour,
   nordfjordeidTourCards,
   nordfjordeidTourListItems,
 } from "@/lib/nordfjordeid-tours";
@@ -77,7 +78,18 @@ export default function ExcursionsIndexPage() {
         belowHero={
           <section className="border-b bg-surface-muted">
             <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
-              <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+              <div className="mb-8">
+                <TourCard
+                  href={featuredVikingTour.href}
+                  image={featuredVikingTour.image}
+                  imageAlt={featuredVikingTour.imageAlt}
+                  title={featuredVikingTour.title}
+                  description={featuredVikingTour.description}
+                  badge={featuredVikingTour.badge}
+                  highlight="viking"
+                />
+              </div>
+              <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-2">
                 {nordfjordeidTourCards.map((tour) => (
                   <TourCard
                     key={tour.href}
@@ -97,10 +109,10 @@ export default function ExcursionsIndexPage() {
         <section>
           <h2>Compare Nordfjordeid shore excursions</h2>
           <p>
-            Each tour below is designed for cruise passengers calling at
-            Nordfjordeid. Briksdal Glacier and Mount Stranda need the longest
-            port windows; Viking heritage and waterfall tours fit shorter
-            schedules. Private highlights tours suit varied timetables.
+            Nordfjordeid is defined by Viking heritage at Sagastad — start
+            there for short and medium port calls. Briksdal Glacier and Mount
+            Stranda suit longer schedules. Private highlights tours adapt to
+            your group and timetable.
           </p>
           <p>
             For port-day planning tools and tier-based recommendations, use the{" "}

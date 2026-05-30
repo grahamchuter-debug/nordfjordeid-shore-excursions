@@ -1,9 +1,13 @@
-/** Verified Wikimedia Commons URLs for Nordfjordeid shore excursion content. */
+/** Verified Wikimedia Commons URLs (resolved via Commons API, HTTP 200 checked). */
 
 const nordfjordeidHarbour =
-  "https://upload.wikimedia.org/wikipedia/commons/3/3a/Nordfjordeid%2C_Norge.jpg";
-const sagastadViking =
-  "https://upload.wikimedia.org/wikipedia/commons/8/8a/Sagastad%2C_Nordfjordeid.jpg";
+  "https://upload.wikimedia.org/wikipedia/commons/a/af/Nordfjordeid%2C_Norway_%28Unsplash%29.jpg";
+const nordfjordeidAerial =
+  "https://upload.wikimedia.org/wikipedia/commons/2/25/Nordfjordeid_ovenfra.jpg";
+const sagastadVikingShip =
+  "https://upload.wikimedia.org/wikipedia/commons/f/f6/Sagastad_06.jpg";
+const sagastadVikingCentre =
+  "https://upload.wikimedia.org/wikipedia/commons/b/bd/Sagastad_02.jpg";
 const briksdalGlacier =
   "https://upload.wikimedia.org/wikipedia/commons/c/ca/Briksdalsbreen_Glacier_-Norway.jpg";
 const briksdalWaterfall =
@@ -17,15 +21,16 @@ const ljoeenViewpoint =
 const geirangerViewpoint =
   "https://upload.wikimedia.org/wikipedia/commons/1/10/Flydalsjuvet_Geiranger_Geirangerfjorden.jpg";
 const tvinnefossen =
-  "https://upload.wikimedia.org/wikipedia/commons/e/ec/Tvinnefossen_%282435899741%29.jpeg";
+  "https://upload.wikimedia.org/wikipedia/commons/4/4f/2012-07_Tvinnefossen_01.jpg";
 const oldedalen =
   "https://upload.wikimedia.org/wikipedia/commons/f/ff/Oldedalen.jpg";
 
 export const siteImages = {
-  hero: nordfjordeidHarbour,
+  hero: sagastadVikingShip,
   nordfjordeidHarbour,
-  nordfjordeidVillage: nordfjordeidHarbour,
-  sagastadViking,
+  nordfjordeidVillage: nordfjordeidAerial,
+  sagastadViking: sagastadVikingShip,
+  sagastadCentre: sagastadVikingCentre,
   briksdalGlacier,
   briksdalWaterfall,
   hornindalLake,
@@ -35,12 +40,12 @@ export const siteImages = {
   tvinnefossen,
   oldedalen,
   portGuide: nordfjordeidHarbour,
-  worthVisiting: sagastadViking,
+  worthVisiting: sagastadVikingShip,
   oneDay: hornindalLake,
   bestTime: briksdalGlacier,
   briksdalTour: briksdalGlacier,
   mountStrandaTour: mountStranda,
-  vikingHeritageTour: sagastadViking,
+  vikingHeritageTour: sagastadVikingShip,
   tvinnefossenTour: tvinnefossen,
   privateHighlightsTour: nordfjordeidHarbour,
   flamPortCard:
@@ -64,17 +69,19 @@ export const siteImages = {
   hellesyltPortCard:
     "https://upload.wikimedia.org/wikipedia/commons/c/c0/Hellesyltfossen_%282%29.jpg",
   trondheimPortCard:
-    "https://upload.wikimedia.org/wikipedia/commons/4/4e/Nidelva%2C_Trondheim.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/e/e1/Houses_on_Nidelva_Riverfront%2C_Trondheim%2C_West_view_20150605_2.jpg",
 } as const;
 
 export const imageAlts = {
-  hero: "Nordfjordeid harbour and peaceful fjord village on Nordfjord, Nordfjordeid Shore Excursions homepage",
+  hero: "Myklebust Ship replica at Sagastad Viking Centre, Nordfjordeid — what makes this port unique",
   nordfjordeidHarbour:
     "Nordfjordeid cruise port harbour with calm fjord waters and village waterfront",
   nordfjordeidVillage:
-    "Peaceful Nordfjordeid fjord village streets and harbour area near the cruise pier",
+    "Aerial view of peaceful Nordfjordeid fjord village on Nordfjord near the cruise pier",
   sagastadViking:
-    "Sagastad Viking Centre with Myklebust Ship replica at Nordfjordeid, Viking heritage",
+    "Myklebust Ship replica at Sagastad Viking Centre, Nordfjordeid Viking heritage",
+  sagastadCentre:
+    "Sagastad Viking Centre building and exhibits at Nordfjordeid",
   briksdalGlacier:
     "Briksdalsbreen glacier terminus reached on shore excursions from Nordfjordeid",
   briksdalWaterfall:
@@ -94,7 +101,7 @@ export const imageAlts = {
   portGuide:
     "Nordfjordeid harbour and village waterfront, cruise port guide for shore passengers",
   worthVisiting:
-    "Sagastad Viking ship replica at Nordfjordeid, is Nordfjordeid worth visiting on a cruise",
+    "Myklebust Ship replica at Sagastad, why Nordfjordeid is worth visiting on a cruise",
   oneDay:
     "Hornindalsvatnet deep blue lake on a one day in Nordfjordeid cruise itinerary",
   bestTime:
@@ -104,11 +111,11 @@ export const imageAlts = {
   mountStrandaTourCard:
     "Mount Stranda panoramic viewpoints and fjord scenery on a Nordfjordeid shore excursion",
   vikingHeritageTourCard:
-    "Nordfjordeid Viking heritage village walk with Sagastad and harbour area",
+    "Myklebust Ship at Sagastad Viking Centre — signature Nordfjordeid shore excursion",
   tvinnefossenTourCard:
     "Tvinnefossen waterfall and scenic countryside on a short Nordfjordeid tour",
   privateHighlightsTourCard:
-    "Private Nordfjordeid highlights tour with flexible village and viewpoint sightseeing",
+    "Nordfjordeid harbour and village on a private highlights tour",
   flamPortCard:
     "Flam harbour with cruise ship at the pier, Flam Shore Excursions",
   bergenPortCard:
@@ -132,5 +139,5 @@ export const imageAlts = {
   hellesyltPortCard:
     "Hellesyltfossen waterfall in the village, Hellesylt Shore Excursions",
   trondheimPortCard:
-    "Nidelva river and Trondheim waterfront, Trondheim Shore Excursions",
+    "Nidelva riverfront houses in Trondheim, Trondheim Shore Excursions",
 } as const;

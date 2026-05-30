@@ -108,6 +108,21 @@ body {
   background-color: var(--norway-blue-hover);
 }
 
+.btn-viking {
+  display: inline-block;
+  border-radius: 9999px;
+  background-color: var(--norway-red);
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #ffffff;
+  transition: background-color 0.15s ease, transform 0.15s ease;
+}
+
+.btn-viking:hover {
+  background-color: #9a7209;
+}
+
 .page-hero {
   background-size: cover;
   background-position: center;
@@ -128,6 +143,15 @@ body {
     rgb(7 24 41 / 0.55) 0%,
     rgb(12 35 64 / 0.42) 50%,
     rgb(12 35 64 / 0.62) 100%
+  );
+}
+
+.page-hero-overlay-viking {
+  background: linear-gradient(
+    180deg,
+    rgb(7 24 41 / 0.72) 0%,
+    rgb(12 35 64 / 0.5) 45%,
+    rgb(45 35 20 / 0.65) 100%
   );
 }
 

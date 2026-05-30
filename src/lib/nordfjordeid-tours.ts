@@ -7,6 +7,18 @@ export type NordfjordeidTourCard = {
   title: string;
   description: string;
   badge: string;
+  highlight?: "viking" | "default";
+};
+
+export const featuredVikingTour: NordfjordeidTourCard = {
+  href: "/excursions/viking-heritage-village-walk",
+  image: siteImages.vikingHeritageTour,
+  imageAlt: imageAlts.vikingHeritageTourCard,
+  title: "Nordfjordeid Viking Heritage and Village Walk",
+  description:
+    "The experience you cannot get at Olden or Geiranger — Sagastad Viking Centre, the Myklebust Ship replica, harbour walks, and peaceful fjord-village culture minutes from the pier. Ideal for shorter cruise calls.",
+  badge: "Only at Nordfjordeid",
+  highlight: "viking",
 };
 
 export const nordfjordeidTourCards: readonly NordfjordeidTourCard[] = [
@@ -16,8 +28,8 @@ export const nordfjordeidTourCards: readonly NordfjordeidTourCard[] = [
     imageAlt: imageAlts.briksdalTourCard,
     title: "Briksdal Glacier Discovery from Nordfjordeid",
     description:
-      "Headline full-day nature tour to Briksdal Glacier with scenic Nordfjord drive, Hornindal Lake, Olden and Loen scenery, glacier lake viewpoints, and waterfalls.",
-    badge: "Headline Tour",
+      "Full-day nature tour to Briksdal Glacier with scenic Nordfjord drive, Hornindal Lake, Olden and Loen scenery, glacier lake viewpoints, and waterfalls.",
+    badge: "Full-Day Glacier",
   },
   {
     href: "/excursions/mount-stranda-panoramic-views",
@@ -25,17 +37,8 @@ export const nordfjordeidTourCards: readonly NordfjordeidTourCard[] = [
     imageAlt: imageAlts.mountStrandaTourCard,
     title: "Mount Stranda and Panoramic Views from Nordfjordeid",
     description:
-      "Major viewpoint and scenic drive tour with Hornindal Lake, Hellesylt, Ljøen viewpoint, Geirangerfjord views, and gondola-style mountain panoramas.",
+      "Scenic drive tour with Hornindal Lake, Hellesylt, Ljøen viewpoint, Geirangerfjord views, and gondola-style mountain panoramas.",
     badge: "Best Viewpoint",
-  },
-  {
-    href: "/excursions/viking-heritage-village-walk",
-    image: siteImages.vikingHeritageTour,
-    imageAlt: imageAlts.vikingHeritageTourCard,
-    title: "Nordfjordeid Viking Heritage and Village Walk",
-    description:
-      "Short-port cultural option through Nordfjordeid village, Sagastad Viking Centre, harbour area, and peaceful town walk with easy activity level.",
-    badge: "Cruise Friendly",
   },
   {
     href: "/excursions/tvinnefossen-waterfall",
@@ -57,7 +60,12 @@ export const nordfjordeidTourCards: readonly NordfjordeidTourCard[] = [
   },
 ] as const;
 
-export const nordfjordeidTourListItems = nordfjordeidTourCards.map((tour) => ({
+export const allNordfjordeidTourCards: readonly NordfjordeidTourCard[] = [
+  featuredVikingTour,
+  ...nordfjordeidTourCards,
+];
+
+export const nordfjordeidTourListItems = allNordfjordeidTourCards.map((tour) => ({
   name: tour.title,
   description: tour.description,
 }));

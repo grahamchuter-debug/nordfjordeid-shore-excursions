@@ -58,7 +58,11 @@ export function ExcursionDetailPage({ excursion }: ExcursionDetailPageProps) {
       <main className="min-h-screen bg-white text-slate-900">
         <ShipScheduleBreadcrumbs items={excursion.breadcrumbs} />
 
-        <PageHero image={excursion.heroImage} imageAlt={excursion.heroImageAlt}>
+        <PageHero
+          image={excursion.heroImage}
+          imageAlt={excursion.heroImageAlt}
+          overlay={excursion.heroHighlight === "viking" ? "viking" : "default"}
+        >
           <h1 className="mb-4 text-3xl font-bold text-white sm:text-4xl md:text-5xl">
             {excursion.headline}
           </h1>

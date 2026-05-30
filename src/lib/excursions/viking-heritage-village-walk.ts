@@ -14,7 +14,8 @@ export const vikingHeritageVillageWalkExcursion: ExcursionData = {
     "Short Nordfjordeid shore excursion with Viking heritage at Sagastad, village walk, and harbour time. Easy activity level for shorter cruise port calls.",
   heroImage: siteImages.vikingHeritageTour,
   heroImageAlt: imageAlts.vikingHeritageTourCard,
-  heroBadge: "Short-port cultural option",
+  heroBadge: "Only at Nordfjordeid",
+  heroHighlight: "viking",
   summary: {
     duration: "Approx. 2 to 2.5 hours",
     meetingPoint: "Nordfjordeid village centre near cruise pier",
@@ -31,9 +32,9 @@ export const vikingHeritageVillageWalkExcursion: ExcursionData = {
   ],
   gallery: [
     { src: siteImages.sagastadViking, alt: imageAlts.sagastadViking },
+    { src: siteImages.sagastadCentre, alt: imageAlts.sagastadCentre },
     { src: siteImages.nordfjordeidHarbour, alt: imageAlts.nordfjordeidHarbour },
     { src: siteImages.nordfjordeidVillage, alt: imageAlts.nordfjordeidVillage },
-    { src: siteImages.portGuide, alt: imageAlts.portGuide },
   ],
   highlights: [
     "Nordfjordeid village streets and peaceful harbour area",

@@ -11,6 +11,7 @@ import { PageHero } from "@/components/page-hero";
 import { PlannerInterestGroups } from "@/components/planner-interest-groups";
 import { TourCard } from "@/components/tour-card";
 import {
+  featuredVikingTour,
   nordfjordeidTourCards,
   nordfjordeidTourListItems,
 } from "@/lib/nordfjordeid-tours";
@@ -39,7 +40,8 @@ export const metadata: Metadata = buildPageMetadata({
 });
 
 const trustBadges = [
-  { label: "Return to ship on time", accent: true },
+  { label: "Sagastad Viking Centre", accent: true },
+  { label: "Return to ship on time", accent: false },
   { label: "Fjord village scenery", accent: false },
   { label: "Cruise passenger friendly", accent: false },
 ] as const;
@@ -63,7 +65,7 @@ const homeFaqs = [
   {
     question: "What is the best Nordfjordeid shore excursion?",
     answer:
-      "Briksdal Glacier Discovery is the headline choice for first-time visitors with six or more hours ashore. For shorter calls, the Viking Heritage and Village Walk fits comfortably near the pier.",
+      "For most short and medium port calls, the Viking Heritage and Village Walk at Sagastad is the signature choice — it is what makes Nordfjordeid distinct from glacier-only ports. With six or more hours ashore, add Briksdal Glacier Discovery.",
   },
   {
     question: "Is Nordfjordeid walkable from the cruise port?",
@@ -92,17 +94,20 @@ export default function Home() {
           imageAlt={imageAlts.hero}
           centered
           compact
-          overlay="light"
+          overlay="viking"
           className="min-h-[25rem] md:min-h-[31rem] lg:min-h-[34rem]"
         >
+          <p className="mb-3 inline-flex rounded-full border border-[var(--norway-red)]/40 bg-[var(--norway-red)]/90 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-white sm:mb-4 sm:text-xs">
+            Home of the Myklebust Ship
+          </p>
           <h1 className="mb-3 text-2xl font-bold text-white sm:mb-5 sm:text-4xl md:text-5xl lg:text-6xl">
             Nordfjordeid Shore Excursions
           </h1>
 
           <p className="mx-auto mb-5 max-w-3xl text-sm text-white/95 sm:mb-7 sm:text-lg md:text-xl">
-            Explore Briksdal Glacier, Hornindal Lake, Mount Stranda, Viking
-            heritage and peaceful fjord village scenery with cruise-friendly
-            shore excursions from Nordfjordeid.
+            Viking heritage at Sagastad, peaceful fjord-village scenery, and
+            cruise-friendly tours to Briksdal Glacier, Hornindal Lake, and Mount
+            Stranda — more than another glacier gateway port.
           </p>
 
           <a
@@ -134,15 +139,29 @@ export default function Home() {
               Popular Nordfjordeid Tours
             </h2>
             <p className="mb-4 max-w-2xl text-slate-600">
-              Cruise-friendly excursions that depart near Nordfjordeid village
-              and fit typical port-day schedules.
-            </p>
-            <p className="mb-8 max-w-2xl rounded-lg border border-slate-200 border-l-[3px] border-l-[var(--norway-red)] bg-white px-4 py-3 text-sm leading-6 text-slate-700">
-              Every excursion featured is selected to fit comfortably within a
-              typical Nordfjordeid cruise port call.
+              Start with Viking heritage at Sagastad — the shore experience that
+              sets Nordfjordeid apart — then explore glacier, viewpoint, and
+              countryside tours when your ship schedule allows.
             </p>
 
-            <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+            <div className="mb-8">
+              <TourCard
+                href={featuredVikingTour.href}
+                image={featuredVikingTour.image}
+                imageAlt={featuredVikingTour.imageAlt}
+                title={featuredVikingTour.title}
+                description={featuredVikingTour.description}
+                badge={featuredVikingTour.badge}
+                highlight="viking"
+                className="md:[&_.relative]:h-64 lg:[&_.relative]:h-72"
+              />
+            </div>
+
+            <h3 className="mb-4 text-lg font-semibold text-slate-800">
+              Glacier, viewpoints &amp; countryside
+            </h3>
+
+            <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-2">
               {nordfjordeidTourCards.map((tour) => (
                 <TourCard
                   key={tour.href}
@@ -179,7 +198,9 @@ export default function Home() {
             </p>
             <ul className="mt-6 list-disc space-y-2 pl-5 text-base leading-8 text-slate-700">
               <li>
-                Sagastad Viking Centre and the Myklebust Ship heritage theme
+                <strong>Sagastad Viking Centre</strong> and the Myklebust Ship —
+                the signature reason to choose Nordfjordeid over glacier-only
+                ports
               </li>
               <li>
                 Briksdal Glacier and Hornindal Lake on full-day nature tours

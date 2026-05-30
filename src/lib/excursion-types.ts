@@ -49,6 +49,7 @@ export type ExcursionData = {
   heroImage: string;
   heroImageAlt: string;
   heroBadge?: string;
+  heroHighlight?: "viking" | "default";
   summary: ExcursionSummary;
   snapshotCards?: readonly ExcursionSnapshotCard[];
   gallery: ExcursionImage[];
