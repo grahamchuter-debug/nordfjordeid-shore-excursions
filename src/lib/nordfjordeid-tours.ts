@@ -16,7 +16,7 @@ export const featuredVikingTour: NordfjordeidTourCard = {
   imageAlt: imageAlts.vikingHeritageTourCard,
   title: "Nordfjordeid Viking Heritage and Village Walk",
   description:
-    "The experience you cannot get at Olden or Geiranger — Sagastad Viking Centre, the Myklebust Ship replica, harbour walks, and peaceful fjord-village culture minutes from the pier. Ideal for shorter cruise calls.",
+    "Sagastad Viking Centre, the Myklebust Ship replica, harbour walks and peaceful fjord-village culture minutes from the pier. Ideal for shorter cruise calls.",
   badge: "Only at Nordfjordeid",
   highlight: "viking",
 };
@@ -28,7 +28,7 @@ export const nordfjordeidTourCards: readonly NordfjordeidTourCard[] = [
     imageAlt: imageAlts.briksdalTourCard,
     title: "Briksdal Glacier Discovery from Nordfjordeid",
     description:
-      "Full-day nature tour to Briksdal Glacier with scenic Nordfjord drive, Hornindal Lake, Olden and Loen scenery, glacier lake viewpoints, and waterfalls.",
+      "Full-day nature day trip from the Nordfjordeid pier to Briksdal Glacier with scenic Nordfjord driving, Hornindal Lake, glacier lake viewpoints and waterfalls.",
     badge: "Full-Day Glacier",
   },
   {
@@ -37,7 +37,7 @@ export const nordfjordeidTourCards: readonly NordfjordeidTourCard[] = [
     imageAlt: imageAlts.mountStrandaTourCard,
     title: "Mount Stranda and Panoramic Views from Nordfjordeid",
     description:
-      "Scenic drive tour with Hornindal Lake, Hellesylt, Ljøen viewpoint, Geirangerfjord views, and gondola-style mountain panoramas.",
+      "Scenic drive tour with Hornindal Lake, Hellesylt corridor scenery, Ljøen viewpoint and gondola-style mountain panoramas where included.",
     badge: "Best Viewpoint",
   },
   {

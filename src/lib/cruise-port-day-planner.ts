@@ -26,7 +26,7 @@ export type CruisePortDayPlannerConfig = {
 
 export const nordfjordeidPortDayPlannerConfig: CruisePortDayPlannerConfig = {
   portName: "Nordfjordeid",
-  heading: "Nordfjordeid Cruise Smart Planner™",
+  heading: "Nordfjordeid port-day planner",
   subtitle: "Plan your shore excursions around your actual time in port.",
   supportingCopy:
     "Built specifically for cruise passengers visiting peaceful Nordfjordeid on Nordfjord.",
@@ -116,7 +116,7 @@ export const nordfjordeidPortDayPlannerConfig: CruisePortDayPlannerConfig = {
       confidenceScore: 90,
       confidenceLabel: "Strong Port Call",
       confidenceMessage:
-        "Enough time for Briksdal Glacier Discovery or Mount Stranda panoramic touring with fjord and mountain scenery.",
+        "Enough time for Briksdal Glacier Discovery or Mount Stranda panoramic touring when tickets and margins are confirmed. Hours alone do not prove both will fit with Sagastad.",
       excursions: [
         {
           label: "Briksdal Glacier Discovery",
@@ -129,7 +129,7 @@ export const nordfjordeidPortDayPlannerConfig: CruisePortDayPlannerConfig = {
       ],
       dayPlan: [
         "Disembark early for glacier or scenic tour departures on busy cruise days",
-        "Morning to afternoon: Briksdal Glacier or Mount Stranda tour",
+        "Morning to afternoon: Briksdal Glacier or Mount Stranda day trip from Nordfjordeid",
         "Pack layers for mountain roads and glacier walking",
         "Allow 45 minutes before all aboard at Nordfjordeid pier",
       ],
@@ -141,9 +141,9 @@ export const nordfjordeidPortDayPlannerConfig: CruisePortDayPlannerConfig = {
       confidenceScore: 95,
       confidenceLabel: "Excellent Full Day",
       confidenceMessage:
-        "Ideal for Briksdal Glacier Discovery, private highlights, and relaxed village and Viking heritage time.",
+        "A long call still does not prove Briksdal and Sagastad will both fit as separate outings. Confirm each plan separately and keep the last hour near the pier.",
       conversionNote:
-        "Most cruise passengers with 8+ hours in Nordfjordeid combine Briksdal Glacier Discovery with private highlights or a relaxed afternoon at Sagastad and the harbour.",
+        "Treat stacking a full glacier day trip with extended village heritage as a stretch, not a default. Hours ashore cannot prove centre hours or coach operation.",
       excursions: [
         {
           label: "Briksdal Glacier Discovery",
@@ -157,9 +157,9 @@ export const nordfjordeidPortDayPlannerConfig: CruisePortDayPlannerConfig = {
       ],
       dayPlan: [
         "Arrive early and confirm your first excursion departure",
-        "Morning: Briksdal Glacier Discovery full-day tour",
+        "Morning: Briksdal Glacier Discovery day trip from Nordfjordeid, or stay local for Sagastad",
         "Midday: Lunch in Nordfjordeid village or at a scenic stop",
-        "Afternoon: Private highlights or Sagastad and harbour time",
+        "Afternoon: Private highlights or Sagastad and harbour time only if margins remain",
         "Keep the final hour free near the cruise port for a calm return to ship",
       ],
     },

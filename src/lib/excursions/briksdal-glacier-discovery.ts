@@ -8,26 +8,26 @@ export const briksdalGlacierDiscoveryExcursion: ExcursionData = {
   path: "/excursions/briksdal-glacier-discovery",
   title,
   headline: `${title} for Cruise Passengers`,
-  lead: "The headline full-day nature tour from Nordfjordeid with Briksdal Glacier, a scenic drive through Nordfjord, Hornindal Lake, Olden and Loen region scenery, glacier lake viewpoints, and waterfalls.",
+  lead: "A full-day nature day trip from the Nordfjordeid pier to Briksdal Glacier, with scenic Nordfjord driving, Hornindal Lake scenery, glacier lake viewpoints and waterfall photo stops.",
   metaTitle: title,
   metaDescription:
-    "Headline Nordfjordeid shore excursion to Briksdal Glacier via Hornindal Lake and Nordfjord scenery. Approx. 6 hours 30 minutes, best for nature lovers and first-time visitors.",
+    "Day trip from Nordfjordeid cruise port to Briksdal Glacier via Hornindal Lake and Nordfjord scenery. Approx. 6 hours 30 minutes for nature lovers with confirmed long calls.",
   heroImage: siteImages.briksdalTour,
   heroImageAlt: imageAlts.briksdalTourCard,
-  heroBadge: "Headline Nordfjordeid shore excursion",
+  heroBadge: "Day trip from Nordfjordeid",
   summary: {
     duration: "Approx. 6 hours 30 minutes",
     meetingPoint: "Nordfjordeid village centre near cruise pier",
     returnReassurance:
       "Long-day timings built around typical six-to-eight-hour port calls",
     bestFor:
-      "Nature lovers and first-time visitors who want the definitive Briksdal Glacier experience",
+      "Nature lovers with a confirmed long call who want Briksdal Glacier as a day trip from Nordfjordeid",
   },
   snapshotCards: [
     { label: "Highlights", value: "Briksdal Glacier, Hornindal Lake, waterfalls" },
     { label: "Activity level", value: "Moderate, walking at glacier viewpoints" },
     { label: "Port call fit", value: "Requires 6 to 8 hours ashore" },
-    { label: "Scenery", value: "Nordfjord, Olden and Loen region valleys" },
+    { label: "Scenery", value: "Nordfjord valleys en route to Briksdal" },
   ],
   gallery: [
     { src: siteImages.briksdalGlacier, alt: imageAlts.briksdalGlacier },
@@ -39,14 +39,14 @@ export const briksdalGlacierDiscoveryExcursion: ExcursionData = {
     "Briksdal Glacier arm of Jostedalsbreen",
     "Scenic drive through Nordfjord with Hornindal Lake views",
     "Europe's deepest lake scenery where the route allows",
-    "Olden and Loen region mountain and valley landscapes",
+    "Mountain and valley landscapes on the approach to Briksdal",
     "Glacier lake viewpoint and waterfall photo stops",
-    "Cruise-friendly long-day departure and return timings",
+    "Cruise-friendly long-day departure and return timings from Nordfjordeid",
   ],
   description: [
-    "Briksdal Glacier is the signature reason many cruise passengers go ashore in Nordfjord country, and this discovery tour from Nordfjordeid combines the glacier terminus with the scenic drive that makes the journey as memorable as the destination.",
-    "The route follows Nordfjord through Hornindalen and past Hornindalsvatnet before continuing toward Oldedalen, Loen, and the Briksdal valley. Waterfalls, farmhouses, and steep green mountains frame every stage of the day.",
-    "Designed for cruise passengers with at least six hours ashore, this is the headline full-day nature tour for first-time visitors who want glacier scenery, lake viewpoints, and enough margin to return to ship on time.",
+    "Briksdal Glacier is a strong full-day nature outing for cruise passengers with enough hours ashore in Nordfjordeid. This discovery tour leaves from the Nordfjordeid pier and combines the glacier terminus with the scenic drive that makes the journey as memorable as the destination.",
+    "The route follows Nordfjord through Hornindalen and past Hornindalsvatnet before continuing toward the Briksdal valley. Waterfalls, farmhouses and steep green mountains frame the day. This is a day trip from Nordfjordeid, not an Olden or Loen port product dressed as local village identity.",
+    "Designed for cruise passengers with at least six hours ashore, this is the longer nature day trip when glacier scenery and lake viewpoints matter more than staying near Sagastad.",
   ],
   included: [
     "Guided Briksdal Glacier discovery tour from Nordfjordeid",
@@ -74,7 +74,7 @@ export const briksdalGlacierDiscoveryExcursion: ExcursionData = {
     {
       question: "Is this the best Nordfjordeid excursion for first-time visitors?",
       answer:
-        "Yes, when you have six or more hours ashore. It is the headline full-day nature tour that combines Briksdal Glacier with Hornindal Lake and Nordfjord scenery.",
+        "Yes, when you have six or more hours ashore and want glacier scenery. It is the longer nature day trip from Nordfjordeid that combines Briksdal Glacier with Hornindal Lake and Nordfjord scenery.",
     },
     {
       question: "Does the tour pass Hornindal Lake?",
@@ -93,8 +93,8 @@ export const briksdalGlacierDiscoveryExcursion: ExcursionData = {
     { label: "One day in Nordfjordeid", href: "/one-day-in-nordfjordeid" },
   ],
   bookingHref: "/excursions",
-  bookingLabel: "Book this excursion",
-  ctaTitle: "Ready to book your Briksdal Glacier discovery tour?",
+  bookingLabel: "Explore this excursion",
+  ctaTitle: "Ready to explore a Briksdal day trip from Nordfjordeid?",
   ctaText:
-    "Experience Briksdal Glacier, Hornindal Lake scenery, and dramatic Nordfjord landscapes from Nordfjordeid.",
+    "Compare this longer glacier outing with Viking heritage and shorter countryside options on this site.",
 };

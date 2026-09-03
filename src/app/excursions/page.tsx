@@ -43,12 +43,12 @@ const faqs = [
     question:
       "What is the best Nordfjordeid excursion for first-time cruise visitors?",
     answer:
-      "The Briksdal Glacier Discovery tour is the headline choice when you have six or more hours in port. For shorter calls, the Viking Heritage and Village Walk or Tvinnefossen Waterfall tour fits comfortably.",
+      "The Viking Heritage and Village Walk at Sagastad is the signature choice for short and medium calls. Briksdal Glacier Discovery is the longer nature day trip when you have six or more hours ashore. For a middle option, try Tvinnefossen Waterfall.",
   },
   {
     question: "How do I choose between Nordfjordeid shore excursions?",
     answer:
-      "Match the tour to your hours ashore: Viking heritage suits under-three-hour calls; Tvinnefossen and private highlights suit 3 to 4 hours; Mount Stranda may fit 4 to 6 hours; Briksdal Glacier and Mount Stranda suit 6 to 8 hours. Use the Cruise Smart Planner on the homepage.",
+      "Match the tour to your hours ashore: Viking heritage suits under-three-hour calls; Tvinnefossen and private highlights suit 3 to 4 hours; Mount Stranda may fit 4 to 6 hours; Briksdal Glacier day trips suit 6 to 8 hours. Use the port-day planner on the homepage.",
   },
   {
     question: "Do all Nordfjordeid excursions depart near the cruise port?",
@@ -72,9 +72,9 @@ export default function ExcursionsIndexPage() {
         relatedLinks={relatedLinks}
         faqs={faqs}
         ctaTitle="Need help choosing a Nordfjordeid tour?"
-        ctaText="Use the Cruise Smart Planner on the homepage to match tours to your ship's timetable."
+        ctaText="Use the port-day planner on the homepage to match tours to your ship's timetable."
         ctaHref="/#planner"
-        ctaButtonLabel="Open Cruise Smart Planner"
+        ctaButtonLabel="Open port-day planner"
         belowHero={
           <section className="border-b bg-surface-muted">
             <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
@@ -109,14 +109,14 @@ export default function ExcursionsIndexPage() {
         <section>
           <h2>Compare Nordfjordeid shore excursions</h2>
           <p>
-            Nordfjordeid is defined by Viking heritage at Sagastad — start
+            Nordfjordeid is defined by Viking heritage at Sagastad - start
             there for short and medium port calls. Briksdal Glacier and Mount
             Stranda suit longer schedules. Private highlights tours adapt to
             your group and timetable.
           </p>
           <p>
             For port-day planning tools and tier-based recommendations, use the{" "}
-            <Link href="/#planner">Cruise Smart Planner</Link> on the homepage.
+            <Link href="/#planner">port-day planner</Link> on the homepage.
           </p>
         </section>
       </ContentPage>

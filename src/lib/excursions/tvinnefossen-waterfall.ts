@@ -33,7 +33,6 @@ export const tvinnefossenWaterfallExcursion: ExcursionData = {
     { src: siteImages.tvinnefossen, alt: imageAlts.tvinnefossen },
     { src: siteImages.hornindalLake, alt: imageAlts.hornindalLake },
     { src: siteImages.nordfjordeidVillage, alt: imageAlts.nordfjordeidVillage },
-    { src: siteImages.oldedalen, alt: imageAlts.oldedalen },
   ],
   highlights: [
     "Tvinnefossen Waterfall in the Nordfjord countryside",
@@ -93,7 +92,7 @@ export const tvinnefossenWaterfallExcursion: ExcursionData = {
     { label: "One day in Nordfjordeid", href: "/one-day-in-nordfjordeid" },
   ],
   bookingHref: "/excursions",
-  bookingLabel: "Book this excursion",
+  bookingLabel: "Explore this excursion",
   ctaTitle: "Ready to visit Tvinnefossen Waterfall?",
   ctaText:
     "Enjoy gentle Nordfjord countryside scenery and waterfall photo stops on a cruise-friendly half-day tour.",

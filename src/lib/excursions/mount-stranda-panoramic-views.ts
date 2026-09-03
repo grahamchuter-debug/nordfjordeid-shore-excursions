@@ -8,10 +8,10 @@ export const mountStrandaPanoramicViewsExcursion: ExcursionData = {
   path: "/excursions/mount-stranda-panoramic-views",
   title,
   headline: `${title} for Cruise Passengers`,
-  lead: "The major viewpoint and scenic drive tour from Nordfjordeid with Hornindal Lake, Hornindalen valley, Hellesylt, Ljøen viewpoint, Geirangerfjord views, Mount Stranda gondola-style panoramas, and coffee and waffles where available.",
+  lead: "A major viewpoint and scenic drive tour from Nordfjordeid with Hornindal Lake, Hornindalen valley, Hellesylt corridor scenery, Ljøen viewpoint, Mount Stranda panoramas, and coffee and waffles where available.",
   metaTitle: title,
   metaDescription:
-    "Major Nordfjordeid shore excursion to Mount Stranda with Hornindal Lake, Ljøen viewpoint, Geirangerfjord views, and panoramic photography stops. Scenic drive tour for cruise passengers.",
+    "Nordfjordeid shore excursion toward Mount Stranda with Hornindal Lake, Ljøen viewpoint and panoramic photography stops. Scenic drive tour for cruise passengers.",
   heroImage: siteImages.mountStrandaTour,
   heroImageAlt: imageAlts.mountStrandaTourCard,
   heroBadge: "Major viewpoint tour",
@@ -30,22 +30,20 @@ export const mountStrandaPanoramicViewsExcursion: ExcursionData = {
     { label: "Port call fit", value: "Ideal for 4 to 6 hour visits when timing allows" },
   ],
   gallery: [
-    { src: siteImages.mountStranda, alt: imageAlts.mountStranda },
     { src: siteImages.ljoeenViewpoint, alt: imageAlts.ljoeenViewpoint },
     { src: siteImages.hornindalLake, alt: imageAlts.hornindalLake },
-    { src: siteImages.geirangerViewpoint, alt: imageAlts.geirangerViewpoint },
+    { src: siteImages.nordfjordeidVillage, alt: imageAlts.nordfjordeidVillage },
   ],
   highlights: [
     "Hornindal Lake and Hornindalen valley scenic drive",
     "Hellesylt gateway scenery en route to viewpoints",
     "Ljøen viewpoint over fjord and mountain valleys",
-    "Geirangerfjord views from elevated panoramas",
-    "Mount Stranda gondola-style mountain perspectives",
+    "Mount Stranda gondola-style mountain perspectives where included",
     "Coffee and waffles and panoramic photography stops",
   ],
   description: [
-    "Mount Stranda and the surrounding Sunnmøre Alps deliver some of the most dramatic viewpoints reachable on a scenic drive from Nordfjordeid. This tour layers fjord-level driving with elevated gondola-style ascents for wide-angle mountain and water perspectives.",
-    "The route crosses Hornindalen and follows scenic roads toward Hellesylt and Ljøen, where steep valley walls and deep fjord waters create classic Norwegian photo opportunities. On clear days, Geirangerfjord views add another dimension to the panorama.",
+    "Mount Stranda and the surrounding Sunnmøre Alps deliver dramatic viewpoints reachable on a scenic drive from Nordfjordeid. This tour layers fjord-level driving with elevated gondola-style ascents where the route includes them.",
+    "The route crosses Hornindalen and follows scenic roads toward Hellesylt and Ljøen, where steep valley walls and deep fjord waters create classic Norwegian photo opportunities. Mountain visibility is weather-dependent. This site does not invent clear-day Geiranger panoramas from every stop.",
     "Designed for cruise passengers with four to six hours ashore when ship timing allows, this is the major viewpoint tour for travellers who want mountain scenery, gentle activity, and enough margin to return to the pier on schedule.",
   ],
   included: [
@@ -73,9 +71,9 @@ export const mountStrandaPanoramicViewsExcursion: ExcursionData = {
         "Most departures run approximately four to five hours, including scenic driving, viewpoint stops, and refreshment time where available.",
     },
     {
-      question: "Can I see Geirangerfjord on this tour?",
+      question: "What views can I expect?",
       answer:
-        "On clear days, elevated viewpoints along the route can include Geirangerfjord panoramas. Visibility depends on weather and routing.",
+        "Expect Nordfjord mountain and valley panoramas when weather allows. Treat any marketed distant fjord views as route- and weather-dependent, not as a guaranteed outcome from this pier.",
     },
     {
       question: "Is this suitable for shorter port calls?",
@@ -94,8 +92,8 @@ export const mountStrandaPanoramicViewsExcursion: ExcursionData = {
     { label: "Nordfjordeid port guide", href: "/nordfjordeid-port-guide" },
   ],
   bookingHref: "/excursions",
-  bookingLabel: "Book this excursion",
-  ctaTitle: "Ready to book your Mount Stranda panoramic tour?",
+  bookingLabel: "Explore this excursion",
+  ctaTitle: "Ready to explore Mount Stranda panoramic views?",
   ctaText:
-    "Experience Hornindal Lake, Ljøen viewpoints, and dramatic fjord panoramas from Nordfjordeid.",
+    "Compare Hornindal Lake and Ljøen viewpoints with Viking heritage and shorter countryside options from Nordfjordeid.",
 };

@@ -14,8 +14,6 @@ const briksdalWaterfall =
   "https://upload.wikimedia.org/wikipedia/commons/c/c7/Briksdal_Glacier_Norway_%28213014897%29.jpeg";
 const hornindalLake =
   "https://upload.wikimedia.org/wikipedia/commons/6/6a/Hornindalsvatnet.jpg";
-const mountStranda =
-  "https://upload.wikimedia.org/wikipedia/commons/a/a8/Hoven_Loen.jpg";
 const ljoeenViewpoint =
   "https://upload.wikimedia.org/wikipedia/commons/3/3c/Ljoen_viewpoint2013-1.jpg";
 const geirangerViewpoint =
@@ -34,7 +32,8 @@ export const siteImages = {
   briksdalGlacier,
   briksdalWaterfall,
   hornindalLake,
-  mountStranda,
+  // Mount Stranda visual slots use Ljøen corridor assets already in-repo.
+  mountStranda: ljoeenViewpoint,
   ljoeenViewpoint,
   geirangerViewpoint,
   tvinnefossen,
@@ -44,7 +43,7 @@ export const siteImages = {
   oneDay: hornindalLake,
   bestTime: briksdalGlacier,
   briksdalTour: briksdalGlacier,
-  mountStrandaTour: mountStranda,
+  mountStrandaTour: ljoeenViewpoint,
   vikingHeritageTour: sagastadVikingShip,
   tvinnefossenTour: tvinnefossen,
   privateHighlightsTour: nordfjordeidHarbour,
@@ -73,7 +72,7 @@ export const siteImages = {
 } as const;
 
 export const imageAlts = {
-  hero: "Myklebust Ship replica at Sagastad Viking Centre, Nordfjordeid — what makes this port unique",
+  hero: "Myklebust Ship replica at Sagastad Viking Centre, Nordfjordeid - what makes this port unique",
   nordfjordeidHarbour:
     "Nordfjordeid cruise port harbour with calm fjord waters and village waterfront",
   nordfjordeidVillage:
@@ -89,15 +88,15 @@ export const imageAlts = {
   hornindalLake:
     "Hornindalsvatnet, Europe's deepest lake, on scenic drives from Nordfjordeid",
   mountStranda:
-    "Panoramic Sunnmøre Alps and fjord views from Mount Stranda area viewpoints",
+    "Ljøen viewpoint overlooking fjord and mountain valleys on the Mount Stranda scenic corridor from Nordfjordeid",
   ljoeenViewpoint:
     "Ljøen viewpoint overlooking fjord and mountain valleys on Mount Stranda tours",
   geirangerViewpoint:
-    "Geirangerfjord panoramas visible on Mount Stranda scenic tours from Nordfjordeid",
+    "Flydalsjuvet Geiranger viewpoint (not used in Nordfjordeid Mount Stranda gallery)",
   tvinnefossen:
     "Tvinnefossen waterfall in the Nordfjord countryside near Nordfjordeid",
   oldedalen:
-    "Oldedalen valley with waterfalls and Nordfjord scenery en route to Briksdal Glacier",
+    "Oldedalen valley scenery on the Briksdal Glacier day trip from Nordfjordeid",
   portGuide:
     "Nordfjordeid harbour and village waterfront, cruise port guide for shore passengers",
   worthVisiting:
@@ -109,9 +108,9 @@ export const imageAlts = {
   briksdalTourCard:
     "Briksdal Glacier discovery tour with Nordfjord valley scenery from Nordfjordeid",
   mountStrandaTourCard:
-    "Mount Stranda panoramic viewpoints and fjord scenery on a Nordfjordeid shore excursion",
+    "Ljøen viewpoint on the Mount Stranda scenic corridor from Nordfjordeid",
   vikingHeritageTourCard:
-    "Myklebust Ship at Sagastad Viking Centre — signature Nordfjordeid shore excursion",
+    "Myklebust Ship at Sagastad Viking Centre - signature Nordfjordeid shore excursion",
   tvinnefossenTourCard:
     "Tvinnefossen waterfall and scenic countryside on a short Nordfjordeid tour",
   privateHighlightsTourCard:

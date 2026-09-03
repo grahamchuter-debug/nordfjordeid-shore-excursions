@@ -55,7 +55,7 @@ export function ContentPage({
   ctaTitle = "Plan your Nordfjordeid shore excursion",
   ctaText = "Browse cruise-friendly tours designed around your ship's time in port, with enough margin to return before all aboard.",
   ctaHref = siteConfig.shoreExcursionsPath,
-  ctaButtonLabel = "View Nordfjordeid shore excursions",
+  ctaButtonLabel = "Explore Nordfjordeid excursions",
   showShipReassurance = true,
   relatedSectionTitle = "Related Nordfjordeid guides",
 }: ContentPageProps) {

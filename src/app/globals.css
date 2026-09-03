@@ -1,25 +1,37 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #334155;
-  --surface-muted: #f5f0e6;
-  --navy: #0c2340;
-  --navy-deep: #071829;
-  --norway-blue: #3d7ea6;
-  --norway-blue-hover: #2f6689;
-  --norway-red: #b8860b;
-  --border-light: #cbd5e1;
+  /* Nordfjordeid: Viking timber brown + cool Nordfjord blue-grey dusk. Not Olden ice/moss. */
+  --background: #ebe6df;
+  --foreground: #1f1a16;
+  --surface: #f5f1eb;
+  --surface-muted: #e2ddd4;
+  --navy: #1c242c;
+  --navy-deep: #12181f;
+  --fjord: #3a5163;
+  --fjord-soft: #4d677a;
+  --harbour: #6b5a48;
+  --accent: #8b6914;
+  --accent-soft: #a8843a;
+  --timber: #6b4f3a;
+  --timber-soft: #8a6a52;
+  --border-light: #cfc6ba;
+  --norway-blue: #3a5163;
+  --norway-blue-hover: #2d4050;
+  --norway-red: #6b4f3a;
+  --gold: #8b6914;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-navy: var(--navy);
+  --color-navy-deep: var(--navy-deep);
+  --color-surface-muted: var(--surface-muted);
   --color-norway-blue: var(--norway-blue);
   --color-norway-red: var(--norway-red);
-  --color-surface-muted: var(--surface-muted);
   --font-sans: var(--font-geist-sans);
+  --font-serif: var(--font-source-serif);
   --font-mono: var(--font-geist-mono);
 }
 
@@ -27,6 +39,16 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-geist-sans), system-ui, sans-serif;
+}
+
+:focus-visible {
+  outline: 2px solid var(--fjord);
+  outline-offset: 2px;
+}
+
+.font-display {
+  font-family: var(--font-source-serif), Georgia, "Times New Roman", serif;
+  letter-spacing: -0.01em;
 }
 
 .bg-navy {
@@ -50,135 +72,158 @@ body {
 }
 
 .accent-bar-blue {
-  background-color: var(--norway-blue);
+  background-color: var(--fjord);
 }
 
 .accent-bar-red {
-  background-color: var(--norway-red);
+  background-color: var(--timber);
 }
 
 .accent-bar-green {
-  background-color: #2d5a4a;
+  background-color: var(--accent);
 }
 
-.btn-primary {
-  display: inline-block;
-  border-radius: 9999px;
-  background-color: var(--norway-blue);
-  padding: 0.625rem 1.5rem;
-  font-size: 0.875rem;
-  font-weight: 600;
-  color: #ffffff;
-  transition: background-color 0.15s ease;
-}
+@layer components {
+  .btn-primary,
+  .btn-primary-on-light,
+  .btn-gold,
+  .btn-viking {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 2.75rem;
+    border-radius: 0.125rem;
+    padding: 0.7rem 1.35rem;
+    font-size: 0.9375rem;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    background-color: var(--timber);
+    color: #fff;
+    transition: background-color 0.15s ease;
+  }
 
-.btn-primary:hover {
-  background-color: var(--norway-blue-hover);
-}
+  .btn-primary:hover,
+  .btn-primary-on-light:hover,
+  .btn-gold:hover,
+  .btn-viking:hover {
+    background-color: var(--timber-soft);
+    color: #fff;
+  }
 
-.btn-secondary {
-  display: inline-block;
-  border-radius: 9999px;
-  border: 1px solid rgb(255 255 255 / 0.35);
-  background-color: rgb(255 255 255 / 0.1);
-  padding: 0.625rem 1.5rem;
-  font-size: 0.875rem;
-  font-weight: 600;
-  color: #ffffff;
-  backdrop-filter: blur(4px);
-  transition: background-color 0.15s ease;
-}
+  .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 2.75rem;
+    border-radius: 0.125rem;
+    border: 1px solid rgb(255 255 255 / 0.35);
+    background-color: rgb(255 255 255 / 0.08);
+    padding: 0.7rem 1.35rem;
+    font-size: 0.9375rem;
+    font-weight: 600;
+    color: #ffffff;
+    transition: background-color 0.15s ease;
+  }
 
-.btn-secondary:hover {
-  background-color: rgb(255 255 255 / 0.2);
-}
+  .btn-secondary:hover {
+    background-color: rgb(255 255 255 / 0.16);
+  }
 
-.btn-primary-on-light {
-  display: inline-block;
-  border-radius: 9999px;
-  background-color: var(--norway-blue);
-  padding: 0.5rem 1rem;
-  font-size: 0.875rem;
-  font-weight: 600;
-  color: #ffffff;
-  transition: background-color 0.15s ease;
-}
+  .btn-outline-dark {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 2.75rem;
+    border-radius: 0.125rem;
+    border: 1px solid var(--border-light);
+    background: transparent;
+    padding: 0.7rem 1.35rem;
+    font-size: 0.9375rem;
+    font-weight: 600;
+    color: var(--foreground);
+    transition: border-color 0.15s ease, background-color 0.15s ease;
+  }
 
-.btn-primary-on-light:hover {
-  background-color: var(--norway-blue-hover);
-}
-
-.btn-viking {
-  display: inline-block;
-  border-radius: 9999px;
-  background-color: var(--norway-red);
-  padding: 0.5rem 1rem;
-  font-size: 0.875rem;
-  font-weight: 600;
-  color: #ffffff;
-  transition: background-color 0.15s ease, transform 0.15s ease;
-}
-
-.btn-viking:hover {
-  background-color: #9a7209;
+  .btn-outline-dark:hover {
+    border-color: var(--fjord);
+    background: var(--surface);
+  }
 }
 
 .page-hero {
   background-size: cover;
-  background-position: center;
+  background-position: center 40%;
   background-repeat: no-repeat;
 }
 
 .page-hero-overlay {
   background: linear-gradient(
-    180deg,
-    rgb(7 24 41 / 0.82) 0%,
-    rgb(12 35 64 / 0.68) 100%
+    90deg,
+    rgb(18 24 31 / 0.84) 0%,
+    rgb(58 81 99 / 0.48) 55%,
+    rgb(107 79 58 / 0.28) 100%
   );
 }
 
 .page-hero-overlay-light {
   background: linear-gradient(
-    180deg,
-    rgb(7 24 41 / 0.55) 0%,
-    rgb(12 35 64 / 0.42) 50%,
-    rgb(12 35 64 / 0.62) 100%
+    90deg,
+    rgb(18 24 31 / 0.72) 0%,
+    rgb(58 81 99 / 0.4) 60%,
+    rgb(107 79 58 / 0.22) 100%
   );
 }
 
 .page-hero-overlay-viking {
   background: linear-gradient(
-    180deg,
-    rgb(7 24 41 / 0.72) 0%,
-    rgb(12 35 64 / 0.5) 45%,
-    rgb(45 35 20 / 0.65) 100%
+    105deg,
+    rgb(18 24 31 / 0.88) 0%,
+    rgb(58 81 99 / 0.55) 45%,
+    rgb(107 79 58 / 0.35) 100%
   );
 }
 
 .hero-content h1,
 .hero-content p,
 .hero-content a {
-  text-shadow: 0 1px 3px rgb(0 0 0 / 0.45), 0 4px 16px rgb(0 0 0 / 0.25);
+  text-shadow: 0 1px 2px rgb(0 0 0 / 0.35);
+}
+
+.hero-eyebrow,
+.section-eyebrow {
+  color: var(--accent-soft);
+  letter-spacing: 0.16em;
+}
+
+.section-eyebrow {
+  color: var(--fjord);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.content-link {
+  color: var(--fjord);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.content-link:hover {
+  text-decoration: underline;
+}
+
+.premium-card {
+  border: 1px solid var(--border-light);
+  background: var(--surface);
 }
 
 .badge-accent-red {
   border: 1px solid rgb(255 255 255 / 0.35);
-  border-left: 3px solid var(--norway-red);
+  border-left: 3px solid var(--accent);
   background-color: rgb(255 255 255 / 0.12);
 }
 
 .badge-hero-red {
-  background-color: var(--norway-red);
+  background-color: var(--timber);
   color: #ffffff;
-}
-
-.content-link {
-  font-weight: 500;
-  color: var(--norway-blue);
-  text-decoration: underline;
-  text-underline-offset: 2px;
-}
-
-.content-link:hover {
-  color: var(--norway-blue-hover);
 }

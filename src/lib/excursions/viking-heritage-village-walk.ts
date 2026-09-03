@@ -94,7 +94,7 @@ export const vikingHeritageVillageWalkExcursion: ExcursionData = {
     { label: "Is Nordfjordeid worth visiting?", href: "/is-nordfjordeid-worth-visiting" },
   ],
   bookingHref: "/excursions",
-  bookingLabel: "Book this excursion",
+  bookingLabel: "Explore this excursion",
   ctaTitle: "Ready to explore Nordfjordeid Viking heritage?",
   ctaText:
     "Discover Sagastad, the harbour, and peaceful fjord-village scenery on a cruise-friendly walk.",

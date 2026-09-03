@@ -93,8 +93,8 @@ export const privateNordfjordeidHighlightsExcursion: ExcursionData = {
     { label: "Nordfjordeid port guide", href: "/nordfjordeid-port-guide" },
   ],
   bookingHref: "/excursions",
-  bookingLabel: "Book this excursion",
-  ctaTitle: "Ready to book your private Nordfjordeid tour?",
+  bookingLabel: "Explore this excursion",
+  ctaTitle: "Ready to explore your private Nordfjordeid tour?",
   ctaText:
     "Enjoy flexible private sightseeing with village charm, Viking heritage, and scenic Nordfjord highlights.",
 };
