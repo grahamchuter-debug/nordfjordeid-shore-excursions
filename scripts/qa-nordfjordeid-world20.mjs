@@ -31,13 +31,14 @@ const rows = data.rows || [];
 const integrity = data.integrity || {};
 
 const expected = {
-  total: 79,
+  total: 101,
   y2026: 43,
   y2027: 36,
+  y2028: 22,
   first: "2026-06-02",
-  last: "2027-10-15",
-  ships: 32,
-  lines: 16,
+  last: "2028-10-10",
+  ships: 36,
+  lines: 17,
 };
 
 if (data.port !== "nordfjordeid") {
@@ -82,10 +83,10 @@ if (integrity.cruiseLines !== expected.lines) {
   pass(`cruise lines ${expected.lines}`);
 }
 
-if (integrity.has2028 || rows.some((r) => String(r.arrival_date).startsWith("2028"))) {
-  fail("2028 schedule data present");
+if ((integrity.byYear?.["2028"] ?? 0) !== 22 || !integrity.has2028) {
+  fail(`2028 ${integrity.byYear?.["2028"]}, expected 22`);
 } else {
-  pass("no 2028 schedule data");
+  pass(`2028 calls 22`);
 }
 
 const required = [
@@ -319,8 +320,14 @@ const expectedMonths = [
   "2027-08",
   "2027-09",
   "2027-10",
+  "2028-05",
+  "2028-06",
+  "2028-07",
+  "2028-08",
+  "2028-09",
+  "2028-10"
 ];
-if (monthKeys.length !== 12 || monthKeys.join(",") !== expectedMonths.join(",")) {
+if (monthKeys.length !== 18 || monthKeys.join(",") !== expectedMonths.join(",")) {
   fail(`populated months ${monthKeys.join(",")}, expected ${expectedMonths.join(",")}`);
 } else {
   pass("12 populated Nordfjordeid months match authority keys");
